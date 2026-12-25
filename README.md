@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Gourab Dandapat
 
-<!--
-**gourab-builds/gourab-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring software engineer | Java full-stack development**
 
-Here are some ideas to get you started:
+I enjoy building practical web applications with thoughtful interfaces, responsive interactions and reliable data handling. I'm developing my skills in Java, software engineering and cloud technologies while working on projects that solve real problems in my own life.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Links |
+| :--- | :--- | :--- |
+| **Anime Vault** | Personal anime watchlist and release tracker with three browsing views, interactive 3D galleries, progress tracking, a decision wheel and a protected owner dashboard. | [Live site](https://anime-vault-ina.pages.dev/) · [Source](https://github.com/gourab-builds/anime-vault) |
+| **The Solo Passenger** | Interactive travel atlas featuring map routes, travel records, destination information and an owner-managed dashboard. | [Live site](https://the-solo-passenger.pages.dev/) · [Source](https://github.com/gourab-builds/the-solo-passenger) |
+
+## Technologies
+
+- **Frontend:** HTML, CSS, JavaScript, responsive design, WebGL
+- **Backend and databases:** SQL, PostgreSQL, Supabase
+- **Development and deployment:** Git, GitHub, Cloudflare Pages
+- **Currently learning:** Java, object-oriented programming, data structures and algorithms, full-stack development, AWS fundamentals
+
+## Current focus
+
+- Building maintainable full-stack projects and improving cross-browser performance.
+- Strengthening software testing, database security and clean code practices.
+- Exploring entry-level software engineering opportunities.
+
+## Connect
+
+[GitHub](https://github.com/gourab-builds) · [X](https://x.com/GourabAlive)
+
+Thanks for visiting my profile!
