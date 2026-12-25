@@ -10,6 +10,7 @@ I enjoy building practical web applications with thoughtful interfaces, responsi
 | :--- | :--- | :--- |
 | **Anime Vault** | Personal anime watchlist and release tracker with three browsing views, interactive 3D galleries, progress tracking, a decision wheel and a protected owner dashboard. | [Live site](https://anime-vault-ina.pages.dev/) · [Source](https://github.com/gourab-builds/anime-vault) |
 | **The Solo Passenger** | Interactive travel atlas featuring map routes, travel records, destination information and an owner-managed dashboard. | [Live site](https://the-solo-passenger.pages.dev/) · [Source](https://github.com/gourab-builds/the-solo-passenger) |
+| **Field Atlas Studio** | Custom map poster designer with worldwide location search, editable themes, typography, map layers, markers, GPX routes and high-resolution PNG, PDF and SVG exports. | [Live site](https://field-atlas-studio.pages.dev/) · [Source](https://github.com/gourab-builds/field-atlas-studio) |
 
 ## Technologies
 
