@@ -28,6 +28,8 @@ I enjoy turning ideas into practical software, with a focus on accessible user i
 | **The Solo Passenger** | Interactive travel atlas with map routes, journey records, destination details and an owner-managed dashboard. | [Live demo ↗](https://the-solo-passenger.pages.dev/) · [Source ↗](https://github.com/gourab-builds/the-solo-passenger) |
 | **Field Atlas Studio** | Worldwide map poster designer with customizable themes, typography, markers, GPX routes, and high-resolution PNG, PDF and SVG exports. | [Live demo ↗](https://field-atlas-studio.pages.dev/) · [Source ↗](https://github.com/gourab-builds/field-atlas-studio) |
 | **BrowserOS** | Genuine browser-based Linux 6.8.12 x86 workspace powered by v86 and WebAssembly, with an interactive terminal, local offline operation and machine snapshots. | [Live demo ↗](https://browseros-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/browseros) |
+| **Pillars Lab** | Interactive Eagle Nebula visualization using NASA/STScI geometry, a 256³ procedural volume, WebGL2 ray marching, cinema mode and 3K PNG export. | [Live demo ↗](https://pillars-lab-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/pillars-lab) |
+| **Cloudwing** | Independent Three.js hummingbird game with a procedural cloud forest, first-person flight, pollination, butterflies and responsive touch controls. | [Play ↗](https://cloudwing-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/cloudwing) |
 
 [**View all repositories →**](https://github.com/gourab-builds?tab=repositories)
 
@@ -40,6 +42,10 @@ I enjoy turning ideas into practical software, with a focus on accessible user i
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-24292E?style=flat-square&logo=threedotjs&logoColor=white)
+![GLSL](https://img.shields.io/badge/GLSL-34495E?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Data, development & deployment**
 
