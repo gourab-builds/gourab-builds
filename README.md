@@ -30,6 +30,7 @@ I enjoy turning ideas into practical software, with a focus on accessible user i
 | **BrowserOS** | Genuine browser-based Linux 6.8.12 x86 workspace powered by v86 and WebAssembly, with an interactive terminal, local offline operation and machine snapshots. | [Live demo ↗](https://browseros-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/browseros) |
 | **Pillars Lab** | Interactive Eagle Nebula visualization using NASA/STScI geometry, a 256³ procedural volume, WebGL2 ray marching, cinema mode and 3K PNG export. | [Live demo ↗](https://pillars-lab-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/pillars-lab) |
 | **Cloudwing** | Independent Three.js hummingbird game with a procedural cloud forest, first-person flight, pollination, butterflies and responsive touch controls. | [Play ↗](https://cloudwing-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/cloudwing) |
+| **Cloudwing · Hummingbird (authorized remix)** | UI and input customization of [Zak Krevitt's original Hummingbird](https://x.com/zak_krevitt), inspired by [Daniel Zambrini's Squirrel View](https://github.com/Zambrini/squirrel-view-opus-5-6). Preserves the original four worlds, artwork and flight physics. | [Play ↗](https://cloudwing-remix-gourab.pages.dev/) · [Source ↗](https://github.com/gourab-builds/cloudwing-remix) |
 
 [**View all repositories →**](https://github.com/gourab-builds?tab=repositories)
 
